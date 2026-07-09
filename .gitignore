@@ -1,0 +1,19 @@
+# 原始书籍资料（私人）
+口腔修复学资料库/
+.understand-anything/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
